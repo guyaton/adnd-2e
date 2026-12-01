@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect x="0" y="0" width="1000" height="760" fill="#f3efe6"/>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#2b2a27">Floor 5 — Duncan's Toy Chest (DM map)</text>
+<text x="40" y="60" font-size="13" fill="#5a574f">Top-down plan. The counter and the way up are at the top; the stairs from Floor 4 come in at the bottom.</text>
+<rect x="60" y="100" width="480" height="560" fill="#fbf8f1"/>
+<rect x="60" y="228" width="480" height="64" fill="#c0392b" fill-opacity="0.07"/>
+<text x="524" y="280.8" font-size="9" fill="#c0392b" text-anchor="end" font-weight="400" font-style="italic">open ground: in the Captain's view</text>
+<g stroke="#000" stroke-opacity="0.07" stroke-width="1">
+<line x1="60" y1="100" x2="60" y2="660"/>
+<line x1="140" y1="100" x2="140" y2="660"/>
+<line x1="220" y1="100" x2="220" y2="660"/>
+<line x1="300" y1="100" x2="300" y2="660"/>
+<line x1="380" y1="100" x2="380" y2="660"/>
+<line x1="460" y1="100" x2="460" y2="660"/>
+<line x1="540" y1="100" x2="540" y2="660"/>
+<line x1="60" y1="100" x2="540" y2="100"/>
+<line x1="60" y1="180" x2="540" y2="180"/>
+<line x1="60" y1="260" x2="540" y2="260"/>
+<line x1="60" y1="340" x2="540" y2="340"/>
+<line x1="60" y1="420" x2="540" y2="420"/>
+<line x1="60" y1="500" x2="540" y2="500"/>
+<line x1="60" y1="580" x2="540" y2="580"/>
+<line x1="60" y1="660" x2="540" y2="660"/>
+</g>
+<rect x="60" y="196" width="336" height="32" fill="#d9c7a7" stroke="#a48f68"/>
+<text x="172" y="218.4" font-size="10" fill="#6b5a3a" text-anchor="middle" font-weight="700">COUNTER</text>
+<rect x="284" y="200.8" width="32" height="22.4" fill="#f4d77a" stroke="#b08d3a"/>
+<circle cx="300" cy="212" r="8" fill="#b08d3a" stroke="#fff" stroke-width="2"/>
+<text x="300" y="215.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">D</text>
+<text x="236" y="255.2" font-size="9" fill="#8a6d1d" text-anchor="middle" font-weight="400">doves' gold box</text>
+<rect x="364" y="100" width="40" height="24" fill="#fff" stroke="#2e4a7d" stroke-width="2"/>
+<circle cx="384.0" cy="144.0" r="9" fill="#2e4a7d" stroke="#fff" stroke-width="2"/>
+<text x="384.0" y="147.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">L</text>
+<text x="412" y="148" font-size="9" fill="#2e4a7d" text-anchor="start" font-weight="400">laundry chute</text>
+<path d="M 124 580 L 124 244 L 420 244 L 420 172 L 332 148" fill="none" stroke="#2e8b57" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+<path d="M 524 580 L 524 244 L 420 244" fill="none" stroke="#2e8b57" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+<text x="124" y="600.0" font-size="9" fill="#2e8b57" text-anchor="middle" font-weight="400" font-style="italic">sneak route</text>
+<text x="476" y="600.0" font-size="9" fill="#2e8b57" text-anchor="middle" font-weight="400" font-style="italic">sneak route</text>
+<rect x="156" y="292" width="32" height="272" fill="#cbb89a" stroke="#8f7b5a"/>
+<rect x="412" y="292" width="32" height="272" fill="#cbb89a" stroke="#8f7b5a"/>
+<text x="172" y="312.0" font-size="9" fill="#5a574f" text-anchor="middle" font-weight="400">shelves</text>
+<text x="428" y="312.0" font-size="9" fill="#5a574f" text-anchor="middle" font-weight="400">shelves</text>
+<rect x="63" y="292" width="24" height="288" fill="#d8b37a" stroke="#9a7440"/>
+<text x="74.4" y="436" font-size="10" fill="#6b4a1a" text-anchor="middle" transform="rotate(-90 74.4 436)">TEDDY BEAR WALL</text>
+<ellipse cx="492" cy="404" rx="24" ry="12.8" fill="#b5651d" stroke="#7a4313"/>
+<text x="492" y="444" font-size="9" fill="#7a4313" text-anchor="middle" font-weight="400">rocking horse</text>
+<text x="492" y="460" font-size="9" fill="#7a4313" text-anchor="middle" font-weight="400" font-style="italic">(rocks by itself)</text>
+<text x="300" y="596" font-size="11" fill="#2b2a27" text-anchor="middle" font-weight="700">MAIN AISLE</text>
+<circle cx="228" cy="324" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="228" y="327.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="372" cy="324" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="372" y="327.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="228" cy="388" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="228" y="391.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="372" cy="388" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="372" y="391.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="228" cy="452" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="228" y="455.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="372" cy="452" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="372" y="455.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="228" cy="516" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="228" y="519.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="372" cy="516" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="372" y="519.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<circle cx="300" cy="268" r="12" fill="#7b1d1d" stroke="#fff" stroke-width="2"/>
+<text x="300" y="272.3" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="300" y="304.0" font-size="10" fill="#7b1d1d" text-anchor="middle" font-weight="400">Captain (winding key)</text>
+<text x="300" y="616.0" font-size="9" fill="#7a766c" text-anchor="middle" font-weight="400" font-style="italic">(a model train loops round the ceiling overhead)</text>
+<g stroke="#34322d" stroke-width="6" stroke-linecap="square" fill="none">
+<line x1="60" y1="100" x2="284" y2="100"/>
+<line x1="316" y1="100" x2="540" y2="100"/>
+<line x1="60" y1="100" x2="60" y2="660"/>
+<line x1="540" y1="100" x2="540" y2="660"/>
+<line x1="60" y1="660" x2="268" y2="660"/>
+<line x1="332" y1="660" x2="540" y2="660"/>
+</g>
+<rect x="284" y="92" width="32" height="16" fill="#c0392b"/>
+<line x1="300" y1="180" x2="300" y2="112.0" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<text x="324" y="87.2" font-size="10" fill="#2e8b57" text-anchor="start" font-weight="700">door wrapped in red ribbon: the way up</text>
+<rect x="92" y="636" width="144" height="24" fill="#dfeaf2" stroke="#7d9db3"/>
+<text x="164" y="628" font-size="9" fill="#4d6b80" text-anchor="middle" font-weight="400">front window (dolls)</text>
+<circle cx="204" cy="648.0" r="8" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="204" y="651.6" font-size="10" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<rect x="268" y="664" width="64" height="48" fill="#efe6d4" stroke="#8a8170"/>
+<line x1="268" y1="673.6" x2="332" y2="673.6" stroke="#8a8170"/>
+<line x1="268" y1="683.2" x2="332" y2="683.2" stroke="#8a8170"/>
+<line x1="268" y1="692.8" x2="332" y2="692.8" stroke="#8a8170"/>
+<line x1="268" y1="702.4" x2="332" y2="702.4" stroke="#8a8170"/>
+<text x="300" y="728" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">stairs up from Floor 4 (the party arrives here)</text>
+<rect x="60" y="737" width="80" height="8" fill="none" stroke="#2b2a27"/>
+<rect x="60" y="737" width="40" height="8" fill="#2b2a27"/>
+<text x="148" y="745" font-size="12" fill="#2b2a27">1 square = 10 ft</text>
+<rect x="620" y="100" width="320" height="220" fill="#fff" stroke="#c9c3b6" rx="6"/>
+<text x="634" y="120" font-size="14" font-weight="700" fill="#2b2a27">Key</text>
+<circle cx="644" cy="140" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="644" y="143.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">N</text>
+<text x="666" y="144" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Nutcracker Soldier (8)</text>
+<circle cx="644" cy="164" r="9" fill="#7b1d1d" stroke="#fff" stroke-width="2"/>
+<text x="644" y="167.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="666" y="168" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Nutcracker Captain + key</text>
+<circle cx="644" cy="188" r="9" fill="#b08d3a" stroke="#fff" stroke-width="2"/>
+<text x="644" y="191.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">D</text>
+<text x="666" y="192" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">The turtle doves</text>
+<circle cx="644" cy="212" r="9" fill="#2e4a7d" stroke="#fff" stroke-width="2"/>
+<text x="644" y="215.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">L</text>
+<text x="666" y="216" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Laundry chute: the real McClane</text>
+<circle cx="644" cy="236" r="9" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="644" y="239.6" font-size="10" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<text x="666" y="240" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Elf on the Shelf (among dolls)</text>
+<line x1="634" y1="260" x2="652" y2="260" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<text x="666" y="264" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">The way up</text>
+<line x1="634" y1="284" x2="654" y2="284" stroke="#2e8b57" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="666" y="288" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Sneak route (thieves only)</text>
+<rect x="634" y="302" width="20" height="12" fill="#c0392b" fill-opacity="0.12"/>
+<text x="666" y="312" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Open ground (Captain sees it)</text>
+<text x="620" y="345" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">The counter runs from the west wall, so</text>
+<text x="620" y="362" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">the only way behind it is round its</text>
+<text x="620" y="379" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">east end, across the open ground.</text>
+<text x="620" y="396" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="620" y="413" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">Only a thief (Ambrosis) can sneak.</text>
+<text x="620" y="430" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">Anyone else wakes the Captain the</text>
+<text x="620" y="447" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">moment they step out from the shelves,</text>
+<text x="620" y="464" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">unless the army is already winding down.</text>
+<text x="620" y="481" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="620" y="498" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">Ambrosis can lift the Captain's key from</text>
+<text x="620" y="515" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">behind: the army winds down in 1d4</text>
+<text x="620" y="532" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">rounds, and the party walks up safely.</text>
+<text x="620" y="549" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="620" y="566" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">Hector (the fake McClane) arrives with</text>
+<text x="620" y="583" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">the party, so he isn't marked.</text>
+</svg>

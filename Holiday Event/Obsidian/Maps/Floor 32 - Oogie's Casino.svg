@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect x="0" y="0" width="1000" height="600" fill="#f3efe6"/>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#2b2a27">Floor 32 — Oogie Boogie's Casino (DM map)</text>
+<text x="40" y="60" font-size="13" fill="#5a574f">Top-down plan. The giant wheel and the way up are at the back (top); the parcel chute drops the party in at the front.</text>
+<rect x="60" y="100" width="560" height="420" fill="#e9f2e4"/>
+<g stroke="#000" stroke-opacity="0.07" stroke-width="1">
+<line x1="60" y1="100" x2="60" y2="520"/>
+<line x1="130" y1="100" x2="130" y2="520"/>
+<line x1="200" y1="100" x2="200" y2="520"/>
+<line x1="270" y1="100" x2="270" y2="520"/>
+<line x1="340" y1="100" x2="340" y2="520"/>
+<line x1="410" y1="100" x2="410" y2="520"/>
+<line x1="480" y1="100" x2="480" y2="520"/>
+<line x1="550" y1="100" x2="550" y2="520"/>
+<line x1="620" y1="100" x2="620" y2="520"/>
+<line x1="60" y1="100" x2="620" y2="100"/>
+<line x1="60" y1="170" x2="620" y2="170"/>
+<line x1="60" y1="240" x2="620" y2="240"/>
+<line x1="60" y1="310" x2="620" y2="310"/>
+<line x1="60" y1="380" x2="620" y2="380"/>
+<line x1="60" y1="450" x2="620" y2="450"/>
+<line x1="60" y1="520" x2="620" y2="520"/>
+</g>
+<rect x="256" y="121" width="168" height="98" rx="20" fill="#6f8f2a" fill-opacity="0.75" stroke="#3f5a12" stroke-width="2"/>
+<rect x="242" y="107" width="196" height="126" rx="24" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="340" y="227.39999999999998" font-size="10" fill="#3f5a12" text-anchor="middle" font-weight="700">BUG-STEW VAT: 2d6 a round</text>
+<circle cx="340" cy="163" r="49" fill="none" stroke="#8a6d1d" stroke-width="4"/>
+<line x1="340" y1="163" x2="389.0" y2="163.0" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="374.6" y2="197.6" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="340.0" y2="212.0" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="305.4" y2="197.6" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="291.0" y2="163.0" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="305.4" y2="128.4" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="340.0" y2="114.0" stroke="#8a6d1d" stroke-width="2"/>
+<line x1="340" y1="163" x2="374.6" y2="128.4" stroke="#8a6d1d" stroke-width="2"/>
+<circle cx="340" cy="163" r="11" fill="#b02a2a" stroke="#fff" stroke-width="2"/>
+<text x="340" y="167.3" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">H</text>
+<text x="235" y="156" font-size="10" fill="#8a6d1d" text-anchor="end" font-weight="700">giant roulette</text>
+<text x="235" y="170" font-size="10" fill="#8a6d1d" text-anchor="end" font-weight="700">wheel, over the vat</text>
+<rect x="445" y="128" width="56" height="28" rx="10" fill="#f4f4f4" stroke="#777" stroke-width="2"/>
+<text x="473" y="173.5" font-size="9" fill="#5a574f" text-anchor="middle" font-weight="400">walking bathtub</text>
+<path d="M 522 184 Q 550 205 620 184" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="1 4" stroke-linecap="round"/>
+<rect x="550" y="107" width="56" height="70" fill="#efe6d4" stroke="#8a8170"/>
+<line x1="550" y1="118.7" x2="606" y2="118.7" stroke="#8a8170"/>
+<line x1="550" y1="130.3" x2="606" y2="130.3" stroke="#8a8170"/>
+<line x1="550" y1="142.0" x2="606" y2="142.0" stroke="#8a8170"/>
+<line x1="550" y1="153.7" x2="606" y2="153.7" stroke="#8a8170"/>
+<line x1="550" y1="165.3" x2="606" y2="165.3" stroke="#8a8170"/>
+<text x="578" y="196.60000000000002" font-size="9" fill="#c0392b" text-anchor="middle" font-weight="400" font-style="italic">velvet rope</text>
+<line x1="578" y1="219" x2="578" y2="114" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<text x="543" y="117.5" font-size="9" fill="#2e8b57" text-anchor="end" font-weight="700">HIGH ROLLERS ONLY</text>
+<rect x="67" y="170" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<rect x="67" y="212" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<rect x="67" y="254" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<rect x="67" y="296" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<rect x="67" y="338" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<rect x="67" y="380" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<rect x="67" y="422" width="28" height="28" fill="#c9a227" stroke="#7a5a10"/>
+<text x="112.5" y="317" font-size="10" fill="#7a5a10" text-anchor="middle" transform="rotate(-90 112.5 317)">SLOT MACHINES (spit spiders)</text>
+<circle cx="200" cy="282" r="28" fill="#2e7d4f" stroke="#1b4d30" stroke-width="2"/>
+<text x="200" y="323" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">roulette</text>
+<circle cx="494" cy="282" r="28" fill="#2e7d4f" stroke="#1b4d30" stroke-width="2"/>
+<text x="494" y="323" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">roulette</text>
+<rect x="158" y="373" width="84" height="42" rx="12" fill="#2e7d4f" stroke="#1b4d30" stroke-width="2"/>
+<text x="200.0" y="428" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">cards</text>
+<rect x="438" y="373" width="84" height="42" rx="12" fill="#2e7d4f" stroke="#1b4d30" stroke-width="2"/>
+<text x="480.0" y="428" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">cards</text>
+<rect x="291" y="296" width="98" height="49" rx="12" fill="#2e7d4f" stroke="#1b4d30" stroke-width="2"/>
+<text x="340.0" y="358" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">DICE TABLE (Oogie waits here)</text>
+<circle cx="340" cy="278.5" r="12" fill="#6b4a1a" stroke="#fff" stroke-width="2"/>
+<text x="340" y="282.8" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">O</text>
+<circle cx="375" cy="334.5" r="7" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="375" y="337.7" font-size="9" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<circle cx="238.5" cy="254" r="8" fill="#5b2c6f" stroke="#fff" stroke-width="2"/>
+<text x="238.5" y="257.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">T</text>
+<circle cx="256" cy="383.5" r="8" fill="#5b2c6f" stroke="#fff" stroke-width="2"/>
+<text x="256" y="387.1" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">T</text>
+<circle cx="532.5" cy="254" r="8" fill="#5b2c6f" stroke="#fff" stroke-width="2"/>
+<text x="532.5" y="257.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">T</text>
+<rect x="312" y="492" width="56" height="28" fill="#b08d3a" stroke="#6b5a3a" stroke-width="2"/>
+<text x="340" y="545.2" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">brass parcel chute from Floor 31 (the party drops in here)</text>
+<rect x="60" y="100" width="560" height="420" fill="none" stroke="#34322d" stroke-width="6"/>
+<rect x="60" y="577" width="70" height="8" fill="none" stroke="#2b2a27"/>
+<rect x="60" y="577" width="35" height="8" fill="#2b2a27"/>
+<text x="138" y="585" font-size="12" fill="#2b2a27">1 square = 10 ft</text>
+<rect x="680" y="100" width="300" height="172" fill="#fff" stroke="#c9c3b6" rx="6"/>
+<text x="694" y="120" font-size="14" font-weight="700" fill="#2b2a27">Key</text>
+<circle cx="704" cy="140" r="9" fill="#6b4a1a" stroke="#fff" stroke-width="2"/>
+<text x="704" y="143.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">O</text>
+<text x="726" y="144" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Oogie Boogie (dice table)</text>
+<circle cx="704" cy="164" r="9" fill="#b02a2a" stroke="#fff" stroke-width="2"/>
+<text x="704" y="167.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">H</text>
+<text x="726" y="168" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Holly, on the wheel</text>
+<circle cx="704" cy="188" r="9" fill="#5b2c6f" stroke="#fff" stroke-width="2"/>
+<text x="704" y="191.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">T</text>
+<text x="726" y="192" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Lock, Shock &amp; Barrel (dealers)</text>
+<circle cx="704" cy="212" r="9" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="704" y="215.6" font-size="10" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<text x="726" y="216" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Elf on the Shelf (on his chips)</text>
+<rect x="694" y="230" width="20" height="12" rx="4" fill="#6f8f2a" stroke="#c0392b" stroke-dasharray="3 2"/>
+<text x="726" y="240" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Vat: 2d6 a round (hazard)</text>
+<line x1="694" y1="260" x2="712" y2="260" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<text x="726" y="264" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">The way up</text>
+<text x="680" y="300" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">The red dashed line round the vat is</text>
+<text x="680" y="317" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">its edge. Anyone in that band can</text>
+<text x="680" y="334" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">slip or be knocked in (see Floor 32).</text>
+<text x="680" y="351" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="680" y="368" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">Jack and Buddy arrive with the</text>
+<text x="680" y="385" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">party, so they aren't marked.</text>
+</svg>

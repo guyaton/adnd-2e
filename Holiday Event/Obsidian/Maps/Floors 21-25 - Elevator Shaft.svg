@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 790" width="1000" height="790" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect x="0" y="0" width="1000" height="790" fill="#f3efe6"/>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#2b2a27">Floors 21–25 — The Elevator Shaft (DM map, side view)</text>
+<text x="40" y="60" font-size="13" fill="#5a574f">A cut-away of the shaft seen from the side. The near wall (ladder) is on the left, the far wall on the right. Each floor is 12 ft.</text>
+<rect x="200" y="124" width="320" height="576" fill="#eceae4"/>
+<g stroke="#000" stroke-opacity="0.07" stroke-width="1">
+<line x1="200" y1="124" x2="200" y2="700"/>
+<line x1="280" y1="124" x2="280" y2="700"/>
+<line x1="360" y1="124" x2="360" y2="700"/>
+<line x1="440" y1="124" x2="440" y2="700"/>
+<line x1="520" y1="124" x2="520" y2="700"/>
+<line x1="200" y1="124" x2="520" y2="124"/>
+<line x1="200" y1="204" x2="520" y2="204"/>
+<line x1="200" y1="284" x2="520" y2="284"/>
+<line x1="200" y1="364" x2="520" y2="364"/>
+<line x1="200" y1="444" x2="520" y2="444"/>
+<line x1="200" y1="524" x2="520" y2="524"/>
+<line x1="200" y1="604" x2="520" y2="604"/>
+<line x1="200" y1="684" x2="520" y2="684"/>
+</g>
+<line x1="154" y1="700" x2="200" y2="700" stroke="#8a8170" stroke-dasharray="3 3"/>
+<text x="150" y="696" font-size="11" fill="#2b2a27" text-anchor="end" font-weight="700">Floor 21</text>
+<line x1="154" y1="604" x2="200" y2="604" stroke="#8a8170" stroke-dasharray="3 3"/>
+<text x="150" y="600" font-size="11" fill="#2b2a27" text-anchor="end" font-weight="700">Floor 22</text>
+<line x1="154" y1="508" x2="200" y2="508" stroke="#8a8170" stroke-dasharray="3 3"/>
+<text x="150" y="504" font-size="11" fill="#2b2a27" text-anchor="end" font-weight="700">Floor 23</text>
+<line x1="154" y1="412" x2="200" y2="412" stroke="#8a8170" stroke-dasharray="3 3"/>
+<text x="150" y="408" font-size="11" fill="#2b2a27" text-anchor="end" font-weight="700">Floor 24</text>
+<line x1="154" y1="316" x2="200" y2="316" stroke="#8a8170" stroke-dasharray="3 3"/>
+<text x="150" y="312" font-size="11" fill="#2b2a27" text-anchor="end" font-weight="700">Floor 25</text>
+<line x1="154" y1="220" x2="200" y2="220" stroke="#8a8170" stroke-dasharray="3 3"/>
+<text x="150" y="216" font-size="11" fill="#2b2a27" text-anchor="end" font-weight="700">Floor 26</text>
+<line x1="336" y1="124" x2="336" y2="700" stroke="#555" stroke-width="2" stroke-opacity="0.6"/>
+<line x1="360" y1="124" x2="360" y2="700" stroke="#555" stroke-width="2" stroke-opacity="0.6"/>
+<line x1="384" y1="124" x2="384" y2="700" stroke="#555" stroke-width="2" stroke-opacity="0.6"/>
+<text x="360" y="172" font-size="10" fill="#555" text-anchor="middle" font-weight="400" font-style="italic">cables</text>
+<line x1="208" y1="700" x2="208" y2="508" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="224" y1="700" x2="224" y2="508" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="208" y1="692" x2="224" y2="692" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="676" x2="224" y2="676" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="660" x2="224" y2="660" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="644" x2="224" y2="644" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="628" x2="224" y2="628" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="612" x2="224" y2="612" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="596" x2="224" y2="596" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="580" x2="224" y2="580" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="564" x2="224" y2="564" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="548" x2="224" y2="548" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="532" x2="224" y2="532" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="208" y1="516" x2="224" y2="516" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="508" x2="480" y2="220" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="496" y1="508" x2="496" y2="220" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="480" y1="500" x2="496" y2="500" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="484" x2="496" y2="484" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="468" x2="496" y2="468" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="452" x2="496" y2="452" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="436" x2="496" y2="436" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="420" x2="496" y2="420" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="404" x2="496" y2="404" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="388" x2="496" y2="388" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="372" x2="496" y2="372" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="356" x2="496" y2="356" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="340" x2="496" y2="340" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="324" x2="496" y2="324" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="308" x2="496" y2="308" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="292" x2="496" y2="292" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="276" x2="496" y2="276" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="260" x2="496" y2="260" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="244" x2="496" y2="244" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="480" y1="228" x2="496" y2="228" stroke="#6b4a1a" stroke-width="1.5"/>
+<rect x="176" y="636" width="24" height="64" fill="#9a9a9a" stroke="#444" stroke-width="2"/>
+<text x="168" y="660" font-size="10" fill="#2b2a27" text-anchor="end" font-weight="700">SERVICE ACCESS</text>
+<text x="168" y="674.4" font-size="10" fill="#2b2a27" text-anchor="end" font-weight="400">(in from the station)</text>
+<rect x="264" y="620" width="160" height="80" fill="#b9bfc4" stroke="#555" stroke-width="2"/>
+<rect x="328" y="617" width="32" height="5" fill="#333"/>
+<text x="344" y="664.0" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="400">elevator car (dead)</text>
+<text x="344" y="682.4" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400" font-style="italic">Ellis inside</text>
+<circle cx="296" cy="600.0" r="10" fill="#2e4a7d" stroke="#fff" stroke-width="2"/>
+<text x="296" y="604.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">F</text>
+<text x="310.4" y="605.6" font-size="10" fill="#2e4a7d" text-anchor="start" font-weight="400">Fritz, by the roof hatch</text>
+<rect x="188.0" y="572" width="12.0" height="40" fill="#cfd6d8" stroke="#6b7278"/>
+<circle cx="193.6" cy="592.0" r="8" fill="#d35400" stroke="#fff" stroke-width="2"/>
+<text x="193.6" y="595.2" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+<rect x="188.0" y="540" width="12.0" height="40" fill="#cfd6d8" stroke="#6b7278"/>
+<circle cx="193.6" cy="560.0" r="8" fill="#d35400" stroke="#fff" stroke-width="2"/>
+<text x="193.6" y="563.2" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+<rect x="188.0" y="508" width="12.0" height="40" fill="#cfd6d8" stroke="#6b7278"/>
+<circle cx="193.6" cy="528.0" r="8" fill="#d35400" stroke="#fff" stroke-width="2"/>
+<text x="193.6" y="531.2" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+<text x="168" y="564" font-size="10" fill="#d35400" text-anchor="end" font-weight="700">3 glyph doors (5d6 each)</text>
+<circle cx="244.0" cy="548" r="10" fill="#7b1d1d" stroke="#fff" stroke-width="2"/>
+<text x="244.0" y="552.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">H</text>
+<text x="257.6" y="552.8" font-size="10" fill="#7b1d1d" text-anchor="start" font-weight="400">Heinrich, chalking</text>
+<rect x="200" y="508" width="40" height="6" fill="#555"/>
+<text x="220.0" y="495.2" font-size="9" fill="#2b2a27" text-anchor="middle" font-weight="400">catwalk</text>
+<rect x="464" y="508" width="56" height="6" fill="#555"/>
+<rect x="468.0" y="484" width="16" height="24" fill="#b5875a" stroke="#7a5a33"/>
+<rect x="484.0" y="484" width="16" height="24" fill="#b5875a" stroke="#7a5a33"/>
+<circle cx="508.0" cy="488.0" r="10" fill="#7b1d1d" stroke="#fff" stroke-width="2"/>
+<text x="508.0" y="492.0" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">U</text>
+<line x1="240" y1="524" x2="464" y2="524" stroke="#2b2a27" stroke-width="1" marker-end="url(#arrR)"/>
+<text x="352" y="532" font-size="10" fill="#2b2a27" text-anchor="middle" font-weight="700">30 ft of open shaft</text>
+<rect x="432" y="436" width="40" height="5" fill="#555"/>
+<circle cx="444.0" cy="420" r="9" fill="#b08d3a" stroke="#fff" stroke-width="2"/>
+<text x="444.0" y="423.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">T</text>
+<circle cx="462.4" cy="420" r="7" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="462.4" y="423.2" font-size="9" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<text x="428.0" y="428" font-size="10" fill="#8a6d1d" text-anchor="end" font-weight="700">Talkboy ledge</text>
+<circle cx="513.6" cy="684" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="652" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="620" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="588" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="556" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="524" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="492" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="460" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="428" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="396" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="364" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="332" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="300" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="268" r="3" fill="#d35400" fill-opacity="0.75"/>
+<circle cx="513.6" cy="236" r="3" fill="#d35400" fill-opacity="0.75"/>
+<rect x="520" y="140" width="16" height="80" fill="#8a8f96" stroke="#444" stroke-width="2"/>
+<text x="540.0" y="172" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">VAULT DOORS (Floor 26)</text>
+<circle cx="504" cy="196" r="11" fill="#d35400" stroke="#fff" stroke-width="2"/>
+<text x="504" y="200.3" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">M</text>
+<line x1="488" y1="212" x2="516.0" y2="212" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<line x1="552" y1="460" x2="552" y2="252" stroke="#d35400" stroke-width="3" marker-end="url(#arrR)"/>
+<text x="560" y="332" font-size="10" fill="#d35400" text-anchor="start" font-weight="700">Floor 25 chain race:</text>
+<text x="560" y="347" font-size="10" fill="#d35400" text-anchor="start" font-weight="400">the glyphs go off from</text>
+<text x="560" y="362" font-size="10" fill="#d35400" text-anchor="start" font-weight="400">2 floors below the party,</text>
+<text x="560" y="377" font-size="10" fill="#d35400" text-anchor="start" font-weight="400">climbing 1 floor a round.</text>
+<line x1="200" y1="124" x2="200" y2="700" stroke="#34322d" stroke-width="6"/>
+<line x1="520" y1="124" x2="520" y2="700" stroke="#34322d" stroke-width="6"/>
+<line x1="200" y1="700" x2="520" y2="700" stroke="#34322d" stroke-width="6"/>
+<rect x="40" y="767" width="80" height="8" fill="none" stroke="#2b2a27"/>
+<rect x="40" y="767" width="40" height="8" fill="#2b2a27"/>
+<text x="128" y="775" font-size="12" fill="#2b2a27">1 square = 10 ft</text>
+<rect x="700" y="100" width="270" height="268" fill="#fff" stroke="#c9c3b6" rx="6"/>
+<text x="714" y="120" font-size="14" font-weight="700" fill="#2b2a27">Key</text>
+<circle cx="724" cy="140" r="9" fill="#2e4a7d" stroke="#fff" stroke-width="2"/>
+<text x="724" y="143.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">F</text>
+<text x="746" y="144" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Fritz (Floor 21)</text>
+<circle cx="724" cy="164" r="9" fill="#d35400" stroke="#fff" stroke-width="2"/>
+<text x="724" y="167.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+<text x="746" y="168" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Glyph door (Floor 22)</text>
+<circle cx="724" cy="188" r="9" fill="#7b1d1d" stroke="#fff" stroke-width="2"/>
+<text x="724" y="191.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">H</text>
+<text x="746" y="192" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Heinrich (22, then 25)</text>
+<circle cx="724" cy="212" r="9" fill="#7b1d1d" stroke="#fff" stroke-width="2"/>
+<text x="724" y="215.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">U</text>
+<text x="746" y="216" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Uli, sniper (23)</text>
+<circle cx="724" cy="236" r="9" fill="#b08d3a" stroke="#fff" stroke-width="2"/>
+<text x="724" y="239.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">T</text>
+<text x="746" y="240" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">The Talkboy (24)</text>
+<circle cx="724" cy="260" r="9" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="724" y="263.6" font-size="10" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<text x="746" y="264" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Elf on the Shelf (24)</text>
+<circle cx="724" cy="284" r="4" fill="#d35400"/>
+<text x="746" y="288" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Demolition chain (far wall)</text>
+<circle cx="724" cy="308" r="9" fill="#d35400" stroke="#fff" stroke-width="2"/>
+<text x="724" y="311.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">M</text>
+<text x="746" y="312" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Master glyph</text>
+<line x1="718" y1="324" x2="718" y2="340" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="730" y1="324" x2="730" y2="340" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="718" y1="332" x2="730" y2="332" stroke="#6b4a1a"/>
+<text x="746" y="336" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">Maintenance ladder</text>
+<line x1="714" y1="356" x2="732" y2="356" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<text x="746" y="360" font-size="12" fill="#2b2a27" text-anchor="start" font-weight="400">The way up (vault doors)</text>
+<text x="700" y="400" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">The climb: up the near-wall ladder</text>
+<text x="700" y="417" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">to the Floor 23 catwalk, across</text>
+<text x="700" y="434" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">30 ft to Uli's platform, then up</text>
+<text x="700" y="451" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">the far-wall ladder to the vault.</text>
+<text x="700" y="468" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic"></text>
+<text x="700" y="485" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">The chain only goes off if Heinrich</text>
+<text x="700" y="502" font-size="11" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">got away on Floor 22.</text>
+</svg>

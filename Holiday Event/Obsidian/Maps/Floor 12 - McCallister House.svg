@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" width="1000" height="780" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- background -->
+  <rect x="0" y="0" width="1000" height="780" fill="#f3efe6"/>
+
+  <!-- title -->
+  <text x="40" y="38" font-size="22" font-weight="700" fill="#2b2a27">Floor 12 — The McCallister House (Downstairs)</text>
+  <text x="40" y="60" font-size="13" fill="#5a574f">Top-down plan. Back of the house at the top, the street at the bottom.</text>
+
+  <!-- back yard -->
+  <rect x="100" y="72" width="680" height="48" fill="#ffffff" stroke="#c9c3b6" stroke-dasharray="4 4"/>
+  <text x="112" y="101" font-size="13" fill="#7a766c">Back yard (snow)</text>
+
+  <!-- back porch -->
+  <rect x="600" y="92" width="80" height="28" fill="#e6dccb" stroke="#8a8170" stroke-width="1.5"/>
+  <text x="640" y="110" font-size="11" fill="#5a574f" text-anchor="middle">Back porch</text>
+
+  <!-- house floor -->
+  <rect x="150" y="120" width="600" height="400" fill="#fffdf7"/>
+
+  <!-- furniture & fixtures -->
+  <!-- den couch -->
+  <rect x="190" y="230" width="120" height="34" rx="6" fill="#d8cdb8" stroke="#a89b82"/>
+  <!-- kitchen counters -->
+  <path d="M 700 128 L 742 128 L 742 280 L 718 280 L 718 152 L 700 152 Z" fill="#cfd6d8" stroke="#8d989b"/>
+  <rect x="540" y="128" width="58" height="24" fill="#cfd6d8" stroke="#8d989b"/>
+  <!-- dining table -->
+  <rect x="570" y="372" width="130" height="66" rx="4" fill="#d9c7a7" stroke="#a48f68"/>
+  <circle cx="585" cy="362" r="7" fill="#e8dcc4" stroke="#a48f68"/>
+  <circle cx="635" cy="362" r="7" fill="#e8dcc4" stroke="#a48f68"/>
+  <circle cx="685" cy="362" r="7" fill="#e8dcc4" stroke="#a48f68"/>
+  <circle cx="585" cy="448" r="7" fill="#e8dcc4" stroke="#a48f68"/>
+  <circle cx="635" cy="448" r="7" fill="#e8dcc4" stroke="#a48f68"/>
+  <circle cx="685" cy="448" r="7" fill="#e8dcc4" stroke="#a48f68"/>
+  <!-- living room sofa -->
+  <rect x="230" y="470" width="110" height="30" rx="6" fill="#d8cdb8" stroke="#a89b82"/>
+  <!-- christmas tree -->
+  <polygon points="345,330 325,375 365,375" fill="#3f7d4a" stroke="#2d5a35"/>
+  <polygon points="345,348 320,400 370,400" fill="#3f7d4a" stroke="#2d5a35"/>
+  <rect x="340" y="400" width="10" height="10" fill="#7a5230"/>
+  <!-- fireplace -->
+  <rect x="152" y="375" width="22" height="80" fill="#b5651d" stroke="#7a4313"/>
+  <rect x="152" y="395" width="12" height="40" fill="#3b2a1a"/>
+
+  <!-- staircase in front hall -->
+  <rect x="392" y="356" width="48" height="150" fill="#efe6d4" stroke="#8a8170"/>
+  <g stroke="#8a8170" stroke-width="1">
+    <line x1="392" y1="371" x2="440" y2="371"/>
+    <line x1="392" y1="386" x2="440" y2="386"/>
+    <line x1="392" y1="401" x2="440" y2="401"/>
+    <line x1="392" y1="416" x2="440" y2="416"/>
+    <line x1="392" y1="431" x2="440" y2="431"/>
+    <line x1="392" y1="446" x2="440" y2="446"/>
+    <line x1="392" y1="461" x2="440" y2="461"/>
+    <line x1="392" y1="476" x2="440" y2="476"/>
+    <line x1="392" y1="491" x2="440" y2="491"/>
+  </g>
+
+  <!-- walls -->
+  <g stroke="#34322d" stroke-width="6" stroke-linecap="square" fill="none">
+    <!-- outer: top wall with back door gap (620-660) and window -->
+    <line x1="150" y1="120" x2="620" y2="120"/>
+    <line x1="660" y1="120" x2="750" y2="120"/>
+    <!-- left -->
+    <line x1="150" y1="120" x2="150" y2="520"/>
+    <!-- right -->
+    <line x1="750" y1="120" x2="750" y2="520"/>
+    <!-- bottom with front door gap (430-470) -->
+    <line x1="150" y1="520" x2="430" y2="520"/>
+    <line x1="470" y1="520" x2="750" y2="520"/>
+  </g>
+  <g stroke="#34322d" stroke-width="3.5" stroke-linecap="square" fill="none">
+    <!-- x=380 wall with door gaps at 200-240 and 400-440 -->
+    <line x1="380" y1="120" x2="380" y2="200"/>
+    <line x1="380" y1="240" x2="380" y2="400"/>
+    <line x1="380" y1="440" x2="380" y2="520"/>
+    <!-- x=520 wall with door gaps at 200-240 and 400-440 -->
+    <line x1="520" y1="120" x2="520" y2="200"/>
+    <line x1="520" y1="240" x2="520" y2="400"/>
+    <line x1="520" y1="440" x2="520" y2="520"/>
+    <!-- den / living divider y=300 with gap 250-290 -->
+    <line x1="150" y1="300" x2="250" y2="300"/>
+    <line x1="290" y1="300" x2="380" y2="300"/>
+    <!-- kitchen / dining divider y=300 with gap 600-640 -->
+    <line x1="520" y1="300" x2="600" y2="300"/>
+    <line x1="640" y1="300" x2="750" y2="300"/>
+    <!-- back hall / front hall y=340 with gap 445-485 -->
+    <line x1="380" y1="340" x2="445" y2="340"/>
+    <line x1="485" y1="340" x2="520" y2="340"/>
+  </g>
+
+  <!-- windows -->
+  <g stroke="#6aa5c9" stroke-width="4">
+    <line x1="210" y1="120" x2="310" y2="120"/>
+    <line x1="200" y1="520" x2="290" y2="520"/>
+    <line x1="590" y1="520" x2="690" y2="520"/>
+  </g>
+
+  <!-- room labels -->
+  <g font-size="15" font-weight="700" fill="#4a4740" text-anchor="middle">
+    <text x="265" y="170">Den</text>
+    <text x="265" y="335">Living Room</text>
+    <text x="450" y="160">Back Hall</text>
+    <text x="478" y="370" font-size="13">Front</text>
+    <text x="478" y="386" font-size="13">Hall</text>
+    <text x="620" y="200">Kitchen</text>
+    <text x="635" y="340">Dining Room</text>
+  </g>
+  <g font-size="11" fill="#6c685f">
+    <text x="180" y="470">Fireplace</text>
+    <text x="180" y="483">&amp; mantel</text>
+    <text x="300" y="425">Christmas tree</text>
+    <text x="395" y="258">Basement door</text>
+    <rect x="395" y="262" width="34" height="8" fill="#8a8170"/>
+  </g>
+
+  <!-- front porch and steps -->
+  <rect x="390" y="520" width="120" height="40" fill="#e6dccb" stroke="#8a8170" stroke-width="1.5"/>
+  <text x="516" y="545" font-size="11" fill="#5a574f">Front porch</text>
+  <rect x="410" y="560" width="80" height="26" fill="#dfeaf2" stroke="#7d9db3" stroke-width="1.5"/>
+  <g stroke="#7d9db3" stroke-width="1">
+    <line x1="410" y1="568" x2="490" y2="568"/>
+    <line x1="410" y1="577" x2="490" y2="577"/>
+  </g>
+
+  <!-- front lawn and walk -->
+  <rect x="100" y="586" width="680" height="110" fill="#ffffff" stroke="#c9c3b6" stroke-dasharray="4 4"/>
+  <rect x="430" y="586" width="40" height="110" fill="#e5e0d6"/>
+  <text x="560" y="612" font-size="13" fill="#7a766c">Front lawn (snow)</text>
+
+  <!-- streetlamp -->
+  <circle cx="140" cy="660" r="9" fill="#f2d16b" stroke="#a88c2a"/>
+  <text x="155" y="664" font-size="11" fill="#6c685f">Fake streetlamp</text>
+
+  <!-- driveway & RV -->
+  <rect x="790" y="390" width="160" height="306" fill="#d9d4ca" stroke="#b2ab9d"/>
+  <text x="870" y="410" font-size="12" fill="#5a574f" text-anchor="middle">Driveway</text>
+  <rect x="808" y="430" width="124" height="200" rx="14" fill="#efe9d2" stroke="#8f8668" stroke-width="2"/>
+  <rect x="820" y="440" width="100" height="28" rx="6" fill="#bfd3dd" stroke="#8f8668"/>
+  <text x="870" y="530" font-size="13" font-weight="700" fill="#4a4740" text-anchor="middle">Cousin Eddie's</text>
+  <text x="870" y="547" font-size="13" font-weight="700" fill="#4a4740" text-anchor="middle">RV</text>
+  <!-- sewage hose to storm drain -->
+  <path d="M 870 630 C 870 660, 900 660, 905 680" stroke="#6b8e3a" stroke-width="4" fill="none"/>
+  <rect x="893" y="680" width="26" height="10" fill="#555" />
+  <text x="860" y="712" font-size="11" fill="#6c685f">Storm drain</text>
+
+  <!-- street -->
+  <rect x="0" y="720" width="1000" height="60" fill="#5d5a54"/>
+  <text x="40" y="756" font-size="14" fill="#f3efe6">The street (snowy, under office lights)</text>
+
+  <!-- arrival from floor 11 -->
+  <path d="M 60 700 L 60 640 L 95 640" stroke="#2f6fa8" stroke-width="3" fill="none" marker-end="url(#arrowBlue)"/>
+  <text x="18" y="716" font-size="12" font-weight="700" fill="#2f6fa8">From Floor 11</text>
+
+  <!-- Harry & Marv route -->
+  <path d="M 300 640 C 120 640, 115 560, 118 470 L 118 112 L 596 112" stroke="#d9822b" stroke-width="3" stroke-dasharray="8 6" fill="none" marker-end="url(#arrowOrange)"/>
+
+  <!-- way up arrow -->
+  <path d="M 416 500 L 416 368" stroke="#2e8b57" stroke-width="5" fill="none" marker-end="url(#arrowGreen)"/>
+
+  <!-- trap markers -->
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <circle cx="450" cy="574" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="450" y="579">1</text>
+    <circle cx="450" cy="532" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="450" y="537">2</text>
+    <circle cx="482" cy="455" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="482" y="460">3</text>
+    <circle cx="635" cy="405" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="635" y="410">4</text>
+    <circle cx="260" cy="145" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="260" y="150">5</text>
+    <circle cx="640" cy="148" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="640" y="153">6</text>
+  </g>
+
+  <!-- elf marker -->
+  <circle cx="190" cy="415" r="12" fill="#f4c430" stroke="#8a6d00" stroke-width="2"/>
+  <text x="190" y="420" font-size="13" font-weight="700" text-anchor="middle" fill="#5a4400">E</text>
+
+  <!-- legend -->
+  <rect x="785" y="80" width="200" height="295" rx="8" fill="#ffffff" stroke="#b2ab9d"/>
+  <text x="800" y="104" font-size="15" font-weight="700" fill="#2b2a27">Key</text>
+  <g font-size="12" fill="#2b2a27">
+    <circle cx="806" cy="126" r="9" fill="#c0392b"/><text x="806" y="130" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+    <text x="822" y="130">Iced front steps</text>
+    <circle cx="806" cy="150" r="9" fill="#c0392b"/><text x="806" y="154" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+    <text x="822" y="154">Red-hot doorknob</text>
+    <circle cx="806" cy="174" r="9" fill="#c0392b"/><text x="806" y="178" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+    <text x="822" y="178">Micro Machines</text>
+    <circle cx="806" cy="198" r="9" fill="#c0392b"/><text x="806" y="202" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+    <text x="822" y="202">Tarantula tray</text>
+    <circle cx="806" cy="222" r="9" fill="#c0392b"/><text x="806" y="226" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+    <text x="822" y="226">Glass ornaments</text>
+    <circle cx="806" cy="246" r="9" fill="#c0392b"/><text x="806" y="250" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+    <text x="822" y="250">Blowtorch (back door)</text>
+    <circle cx="806" cy="272" r="9" fill="#f4c430" stroke="#8a6d00"/><text x="806" y="276" fill="#5a4400" font-weight="700" text-anchor="middle">E</text>
+    <text x="822" y="276">Elf on the Shelf</text>
+    <line x1="797" y1="298" x2="815" y2="298" stroke="#2e8b57" stroke-width="5"/>
+    <text x="822" y="302">Way up: stairs</text>
+    <text x="822" y="316">to Floor 13</text>
+    <line x1="797" y1="338" x2="815" y2="338" stroke="#d9822b" stroke-width="3" stroke-dasharray="6 4"/>
+    <text x="822" y="342">Harry &amp; Marv's</text>
+    <text x="822" y="356">route round the back</text>
+  </g>
+
+  <!-- arrowheads -->
+  <defs>
+    <marker id="arrowGreen" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="8" orient="auto">
+      <path d="M0,2 L14,8 L0,14 Z" fill="#2e8b57"/>
+    </marker>
+    <marker id="arrowOrange" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="8" orient="auto">
+      <path d="M0,2 L14,8 L0,14 Z" fill="#d9822b"/>
+    </marker>
+    <marker id="arrowBlue" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="8" orient="auto">
+      <path d="M0,2 L14,8 L0,14 Z" fill="#2f6fa8"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect x="0" y="0" width="1000" height="800" fill="#f3efe6"/>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#2b2a27">Floor 14 — The Treehouse Chase (DM diagram)</text>
+<text x="40" y="60" font-size="13" fill="#5a574f">Side view, not to scale. The chase runs one obstacle per round, from the zip-line landing up to the lookout hut.</text>
+<rect x="30" y="80" width="660" height="690" fill="#f7f5f0" stroke="#d8d2c4"/>
+<rect x="30" y="740" width="660" height="30" fill="#ffffff" stroke="#d8d2c4"/>
+<text x="360" y="760" font-size="11" fill="#7a766c" text-anchor="middle" font-weight="400" font-style="italic">the back yard (snow)</text>
+<rect x="400" y="150" width="34" height="590" fill="#7a4f2a" stroke="#4e3219"/>
+<path d="M 434 360 Q 520 345 640 352" stroke="#7a4f2a" stroke-width="10" fill="none"/>
+<path d="M 400 260 Q 340 245 300 250" stroke="#7a4f2a" stroke-width="8" fill="none"/>
+<rect x="45" y="120" width="160" height="140" fill="#efe6d4" stroke="#8a8170" stroke-width="2"/>
+<polygon points="45,120 125,90 205,120" fill="#d8cdb8" stroke="#8a8170" stroke-width="2"/>
+<rect x="195" y="170" width="12" height="36" fill="#bcd3e6" stroke="#6b7278"/>
+<text x="125" y="150" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">Kevin's attic</text>
+<text x="125" y="166" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">(Floor 14)</text>
+<text x="125" y="226" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400" font-style="italic">Charlie Brown &amp; the tree</text>
+<circle cx="80" cy="200" r="8" fill="#f4c430" stroke="#fff" stroke-width="2"/>
+<text x="80" y="203.6" font-size="10" font-weight="700" fill="#2b2a27" text-anchor="middle">E</text>
+<text x="92" y="245" font-size="9" fill="#5a574f" text-anchor="start" font-weight="400">Elf on Kevin's pillow</text>
+<line x1="207" y1="188" x2="330" y2="640" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="268" y="400" font-size="11" fill="#555" text-anchor="start" font-weight="400" font-style="italic">zip line</text>
+<rect x="300" y="650" width="220" height="10" fill="#c79a62" stroke="#8a6234"/>
+<text x="446" y="680" font-size="10" fill="#c0392b" text-anchor="start" font-weight="700">LANDING: the Grinch snatches the tree</text>
+<text x="446" y="694" font-size="10" fill="#c0392b" text-anchor="start" font-weight="400">(Max runs off with it) · lead starts at 4</text>
+<line x1="440" y1="560" x2="458" y2="560" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="572" x2="458" y2="572" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="584" x2="458" y2="584" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="596" x2="458" y2="596" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="608" x2="458" y2="608" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="620" x2="458" y2="620" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="632" x2="458" y2="632" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="644" x2="458" y2="644" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="440" y1="552" x2="440" y2="650" stroke="#6b4a1a" stroke-width="2"/>
+<line x1="458" y1="552" x2="458" y2="650" stroke="#6b4a1a" stroke-width="2"/>
+<circle cx="475" cy="605" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="475" y="609.7" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="400" y="550" width="130" height="10" fill="#c79a62" stroke="#8a6234"/>
+<path d="M 530 552 Q 560 585 590 552" fill="none" stroke="#6b4a1a" stroke-width="2"/>
+<path d="M 530 545 Q 560 575 590 545" fill="none" stroke="#6b4a1a" stroke-width="1.5"/>
+<line x1="536" y1="552" x2="536" y2="559" stroke="#6b4a1a"/>
+<line x1="544" y1="558" x2="544" y2="565" stroke="#6b4a1a"/>
+<line x1="552" y1="562" x2="552" y2="569" stroke="#6b4a1a"/>
+<line x1="560" y1="563" x2="560" y2="570" stroke="#6b4a1a"/>
+<line x1="568" y1="562" x2="568" y2="569" stroke="#6b4a1a"/>
+<line x1="576" y1="558" x2="576" y2="565" stroke="#6b4a1a"/>
+<line x1="584" y1="552" x2="584" y2="559" stroke="#6b4a1a"/>
+<circle cx="560" cy="600" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="560" y="604.7" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="590" y="550" width="90" height="10" fill="#c79a62" stroke="#8a6234"/>
+<line x1="610" y1="356" x2="610" y2="470" stroke="#444" stroke-width="2"/>
+<ellipse cx="610" cy="480" rx="15" ry="9" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M 640 540 Q 625 470 560 438" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrR)"/>
+<circle cx="660" cy="478" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="660" y="482.7" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="430" y="430" width="150" height="10" fill="#c79a62" stroke="#8a6234"/>
+<circle cx="455" cy="300" r="9" fill="none" stroke="#444" stroke-width="2"/>
+<line x1="447" y1="300" x2="447" y2="425" stroke="#444" stroke-width="1.5"/>
+<line x1="463" y1="300" x2="463" y2="390" stroke="#444" stroke-width="1.5"/>
+<path d="M 453 390 L 473 390 L 470 408 L 456 408 Z" fill="#b5875a" stroke="#7a5a33"/>
+<circle cx="500" cy="372" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="500" y="376.7" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<rect x="330" y="310" width="140" height="10" fill="#c79a62" stroke="#8a6234"/>
+<path d="M 360 305 C 300 285, 300 255, 360 245 C 420 235, 420 210, 360 200" fill="none" stroke="#c0392b" stroke-width="9" stroke-opacity="0.35"/>
+<path d="M 360 305 C 300 285, 300 255, 360 245 C 420 235, 420 210, 360 200" fill="none" stroke="#8a1f1f" stroke-width="1.5"/>
+<circle cx="285" cy="262" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="285" y="266.7" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="285" y="290" font-size="9" fill="#8a1f1f" text-anchor="middle" font-weight="400" font-style="italic">climbed UP</text>
+<rect x="330" y="190" width="170" height="10" fill="#c79a62" stroke="#8a6234"/>
+<rect x="345" y="120" width="140" height="70" fill="#d9b98a" stroke="#8a6234" stroke-width="2"/>
+<polygon points="335,122 415,92 495,122" fill="#a87b45" stroke="#8a6234" stroke-width="2"/>
+<rect x="470" y="145" width="15" height="45" fill="#6b4a1a" stroke="#3e2a10"/>
+<text x="405" y="150" font-size="10" fill="#4e3219" text-anchor="middle" font-weight="700">LOOKOUT HUT</text>
+<circle cx="372" cy="172" r="9" fill="#2e4a7d" stroke="#fff" stroke-width="2"/>
+<text x="372" y="175.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<circle cx="395" cy="108" r="12" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="395" y="112.7" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<line x1="487" y1="168" x2="560" y2="168" stroke="#2e8b57" stroke-width="4" marker-end="url(#arr)"/>
+<text x="566" y="160" font-size="10" fill="#2e8b57" text-anchor="start" font-weight="700">stuck door: stairs</text>
+<text x="566" y="174" font-size="10" fill="#2e8b57" text-anchor="start" font-weight="700">to Floor 15 (church)</text>
+<rect x="710" y="80" width="270" height="690" fill="#fff" stroke="#c9c3b6" rx="6"/>
+<text x="724" y="104" font-size="14" fill="#2b2a27" text-anchor="start" font-weight="700">Obstacles (one per round)</text>
+<circle cx="734" cy="124" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="734" y="127.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="752" y="128" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Rope ladder up the trunk</text>
+<text x="752" y="143" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">Climb Walls or Str · Candy Cane Hook skips</text>
+<circle cx="734" cy="164" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="734" y="167.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="752" y="168" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Rope bridge</text>
+<text x="752" y="183" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">Dex · Sure-Footed: automatic</text>
+<circle cx="734" cy="204" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="734" y="207.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="752" y="208" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Tire swing across the gap</text>
+<text x="752" y="223" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">Dex −2 · Levitate</text>
+<circle cx="734" cy="244" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="734" y="247.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="752" y="248" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Pulley bucket</text>
+<text x="752" y="263" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">Str (2 can team up) · Grommond, or Enlarge</text>
+<circle cx="734" cy="284" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="734" y="287.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="752" y="288" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Twisty slide, climbed up</text>
+<text x="752" y="303" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">Dex · Entangle: handholds</text>
+<circle cx="734" cy="324" r="9" fill="#c0392b" stroke="#fff" stroke-width="2"/>
+<text x="734" y="327.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="752" y="328" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Lookout hut</text>
+<text x="752" y="343" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">Lead 1–2: cornered · Lead 3+: he escapes</text>
+<text x="724" y="374" font-size="13" fill="#2b2a27" text-anchor="start" font-weight="700">Each round</text>
+<text x="724" y="392" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Two chasers roll (swap between rounds).</text>
+<text x="724" y="408" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Each chaser who succeeds: lead −1.</text>
+<text x="724" y="424" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Neither succeeds: lead +1.</text>
+<text x="724" y="440" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">One support action for everyone else.</text>
+<text x="724" y="456" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Lead 0 at any point: caught.</text>
+<text x="724" y="472" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Spells / grabs on him or Max: lead ≤1.</text>
+<text x="724" y="488" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Mockingbird "Max! DROP IT!": lead ≤2.</text>
+<text x="724" y="504" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">Area spells on Max: 1 on d6 snaps</text>
+<text x="724" y="520" font-size="10.5" fill="#5a574f" text-anchor="start" font-weight="400">  the tree's one branch.</text>
+<text x="724" y="554" font-size="13" fill="#2b2a27" text-anchor="start" font-weight="700">Lead track</text>
+<rect x="724" y="566" width="26" height="26" fill="#fbeeee" stroke="#2b2a27"/>
+<text x="737.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">0</text>
+<rect x="750" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="763.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">1</text>
+<rect x="776" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="789.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">2</text>
+<rect x="802" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="815.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">3</text>
+<rect x="828" y="566" width="26" height="26" fill="#eef7f1" stroke="#2b2a27"/>
+<text x="841.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">4</text>
+<rect x="854" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="867.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">5</text>
+<rect x="880" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="893.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">6</text>
+<rect x="906" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="919.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">7</text>
+<rect x="932" y="566" width="26" height="26" fill="#fff" stroke="#2b2a27"/>
+<text x="945.0" y="584" font-size="12" fill="#2b2a27" text-anchor="middle" font-weight="700">8</text>
+<text x="737.0" y="606" font-size="9" fill="#c0392b" text-anchor="middle" font-weight="400">caught</text>
+<text x="841.0" y="606" font-size="9" fill="#2e8b57" text-anchor="middle" font-weight="400">start</text>
+<text x="724" y="626" font-size="11" fill="#2b2a27" text-anchor="start" font-weight="700">Round:</text>
+<rect x="774" y="614" width="24" height="18" fill="#fff" stroke="#5a574f"/>
+<text x="786" y="628" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">1</text>
+<rect x="804" y="614" width="24" height="18" fill="#fff" stroke="#5a574f"/>
+<text x="816" y="628" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">2</text>
+<rect x="834" y="614" width="24" height="18" fill="#fff" stroke="#5a574f"/>
+<text x="846" y="628" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">3</text>
+<rect x="864" y="614" width="24" height="18" fill="#fff" stroke="#5a574f"/>
+<text x="876" y="628" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">4</text>
+<rect x="894" y="614" width="24" height="18" fill="#fff" stroke="#5a574f"/>
+<text x="906" y="628" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">5</text>
+<rect x="924" y="614" width="24" height="18" fill="#fff" stroke="#5a574f"/>
+<text x="936" y="628" font-size="10" fill="#5a574f" text-anchor="middle" font-weight="400">6</text>
+<text x="724" y="654" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400" font-style="italic">Keep a coin on each track.</text>
+<text x="724" y="680" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">C = Cindy Lou Who (in the hut)</text>
+<text x="724" y="696" font-size="10" fill="#5a574f" text-anchor="start" font-weight="400">E = the Elf (Kevin's pillow)</text>
+</svg>
